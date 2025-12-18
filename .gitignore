@@ -1,0 +1,12 @@
+# PyCharm
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Generated data
+preprocessed_data/
+processed_data/
